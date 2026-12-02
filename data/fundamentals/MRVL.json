@@ -1,6 +1,6 @@
 {
   "ticker": "MRVL",
-  "as_of": "2026-12-01T10:58:11+00:00",
+  "as_of": "2026-12-02T17:29:11+00:00",
   "currency": "USD",
   "cik": 1835632,
   "financials": {
@@ -193,43 +193,43 @@
       }
     ],
     "ttm": {
-      "end": "2026-08-01",
+      "end": "2026-10-31",
       "method": "ttm",
-      "revenue": 9450300000,
-      "gross_profit": 4934100000,
-      "cost_of_revenue": 4516200000,
-      "operating_income": 1561300000,
+      "revenue": 10531000000,
+      "gross_profit": 5531600000,
+      "cost_of_revenue": 4999400000,
+      "operating_income": 1847400000,
       "pretax_income": 3046600000,
-      "income_tax": 418700000,
-      "net_income": 2639900000,
-      "interest_expense": 216400000,
-      "sbc": 828900000,
+      "income_tax": 208300000,
+      "net_income": 1431700000,
+      "interest_expense": 227600000,
+      "sbc": 976200000,
       "dna": 221700000,
-      "cfo": 2200300000,
-      "capex": 470200000,
-      "net_capex": 248500000,
-      "gross_margin": 0.5221104091933589,
-      "operating_margin": 0.1652116864014899,
-      "effective_tax_rate": 0.13743189128864963,
-      "fcf": 1730100000,
-      "sbc_pct_revenue": 0.08771150122218342
+      "cfo": 2393500000,
+      "capex": 578200000,
+      "net_capex": 356500000,
+      "gross_margin": 0.5252682556262463,
+      "operating_margin": 0.17542493590352293,
+      "effective_tax_rate": 0.06837129915315433,
+      "fcf": 1815300000,
+      "sbc_pct_revenue": 0.09269774950147185
     },
     "balance": {
-      "date": "2026-08-01",
-      "cash": 3932800000,
+      "date": "2026-10-31",
+      "cash": 3922000000,
       "short_investments": null,
       "minority_interest": null,
-      "equity": 18531600000,
-      "total_assets": 27554600000,
+      "equity": 19065200000,
+      "total_assets": 28474000000,
       "nol": null,
-      "goodwill": 13873900000,
-      "intangibles": 2346600000,
-      "debt": 4962900000,
-      "operating_leases": 323200000
+      "goodwill": 13978900000,
+      "intangibles": 2153100000,
+      "debt": 4964700000,
+      "operating_leases": 331600000
     },
     "shares_outstanding": {
-      "value": 876900000,
-      "date": "2026-08-21"
+      "value": 878200000,
+      "date": "2026-11-24"
     }
   },
   "profile": {
@@ -245,27 +245,27 @@
     "summary_en": "Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality. It offers a portfolio of ethernet solutions, including spanning controllers, network adapters, physical transceivers, and switches; single or multiple core processors; and custom application specific integrated circuits, interconnects, fibre channel adapters, and processors. The company also provides interconnect products, including pulse amplitude modulation, coherent and coherent-lite digital signal processors (DSPs), laser drivers, trans-impedance amplifiers, silicon photonics, co-packaged optics, linear pluggable optics chipsets, data center interconnect, active electrical cable DSPs and peripheral component interconnect express retimer solutions; fibre channel products comprising host bus adapters and controllers for server and storage system connectivity; storage controllers for hard disk drives and solid-state-drives; host system interfaces, including serial advanced technology attachment and serial attached SCSI, peripheral component interconnect express, compute express link switches, non-volatile memory express (NVMe), and NVMe over fabrics; and develops ultra accelerator linkTM switches and ethernet for scale-up networking switches. The company serves data centers, communications, and other markets. It offers its products through direct customers and distributors. The company has collaboration with to address AI infrastructure needs at the server and pod levels. Marvell Technology, Inc. was incorporated in 1995 and is headquartered in Wilmington, Delaware."
   },
   "market": {
-    "price": 144.93,
-    "price_time": "2026-11-30T21:00:00+00:00",
+    "price": 153.32,
+    "price_time": "2026-12-02T17:29:10+00:00",
     "beta": 2.327,
-    "market_cap": 130403065856,
-    "shares_outstanding": 876900000,
-    "shares_source": "EDGAR (2026-08-21)",
-    "shares_implied_by_mcap": 899765858.3868073,
+    "market_cap": 137952116736,
+    "shares_outstanding": 878200000,
+    "shares_source": "EDGAR (2026-11-24)",
+    "shares_implied_by_mcap": 899765958.3615967,
     "diluted_shares_wavg": {
-      "value": 907100000,
-      "end": "2026-08-01"
+      "value": 912200000,
+      "end": "2026-10-31"
     },
     "high_52w": 329.88,
     "low_52w": 70.69,
-    "vol_1y": 0.8768580325406528,
-    "days": 251,
+    "vol_1y": 0.8767821634097674,
+    "days": 252,
     "min_1y": 73.6588363647461,
     "max_1y": 316.2828369140625
   },
   "rates": {
-    "risk_free": 0.049400000000000006,
-    "risk_free_date": "2026-11-27",
+    "risk_free": 0.0493,
+    "risk_free_date": "2026-11-30",
     "erp": 0.045,
     "erp_source": "manual (VALUADOR_ERP)"
   },
@@ -286,8 +286,7 @@
   },
   "estimates": null,
   "warnings": [
-    "EDGAR: balance viejo: 2026-08-01",
-    "mercado: acciones: 876,900,000 (EDGAR (2026-08-21)) vs capitalización/precio 899,765,858; puede faltar una clase de acciones",
+    "mercado: acciones: 878,200,000 (EDGAR (2026-11-24)) vs capitalización/precio 899,765,958; puede faltar una clase de acciones",
     "sin consenso de analistas: g1 saldrá de la tendencia histórica"
   ]
 }
