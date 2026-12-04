@@ -1,6 +1,6 @@
 {
   "ticker": "GOOGL",
-  "as_of": "2026-12-03T21:35:21+00:00",
+  "as_of": "2026-12-04T11:05:02+00:00",
   "currency": "USD",
   "cik": 1652044,
   "financials": {
@@ -244,7 +244,7 @@
   "market": {
     "price": 291.71,
     "price_time": "2026-12-03T21:00:01+00:00",
-    "beta": 1.226,
+    "beta": 1.197,
     "market_cap": 3586282487808,
     "shares_outstanding": 12294000000,
     "shares_source": "yfinance (implied, todas las clases)",
@@ -255,7 +255,7 @@
     },
     "high_52w": 408.61,
     "low_52w": 262.73,
-    "vol_1y": 0.3471751658336138,
+    "vol_1y": 0.3471752211258651,
     "days": 251,
     "min_1y": 265.2900085449219,
     "max_1y": 402.1211853027344

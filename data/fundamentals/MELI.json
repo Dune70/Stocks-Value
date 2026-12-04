@@ -1,6 +1,6 @@
 {
   "ticker": "MELI",
-  "as_of": "2026-12-03T21:35:22+00:00",
+  "as_of": "2026-12-04T11:05:03+00:00",
   "currency": "USD",
   "cik": 1099590,
   "financials": {
@@ -247,7 +247,7 @@
   "market": {
     "price": 1496.49,
     "price_time": "2026-12-03T21:00:01+00:00",
-    "beta": 1.39,
+    "beta": 1.393,
     "market_cap": 75867250688,
     "shares_outstanding": 50696802,
     "shares_source": "EDGAR (2026-11-04)",

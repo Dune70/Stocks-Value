@@ -1,6 +1,6 @@
 {
   "ticker": "TEM",
-  "as_of": "2026-12-03T21:35:28+00:00",
+  "as_of": "2026-12-04T11:05:07+00:00",
   "currency": "USD",
   "cik": 1717115,
   "financials": {
@@ -207,7 +207,7 @@
   "market": {
     "price": 64.11,
     "price_time": "2026-12-03T21:00:00+00:00",
-    "beta": 3.613,
+    "beta": 3.698,
     "market_cap": 12819501056,
     "shares_outstanding": 199961029,
     "shares_source": "yfinance (implied, todas las clases)",

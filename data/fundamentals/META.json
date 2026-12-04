@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "as_of": "2026-12-03T21:35:23+00:00",
+  "as_of": "2026-12-04T11:05:04+00:00",
   "currency": "USD",
   "cik": 1326801,
   "financials": {
@@ -244,7 +244,7 @@
   "market": {
     "price": 627.51,
     "price_time": "2026-12-03T21:00:01+00:00",
-    "beta": 1.279,
+    "beta": 1.258,
     "market_cap": 1604066869248,
     "shares_outstanding": 2556241253,
     "shares_source": "yfinance (implied, todas las clases)",

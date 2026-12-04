@@ -1,6 +1,6 @@
 {
   "ticker": "CLS",
-  "as_of": "2026-12-03T21:35:20+00:00",
+  "as_of": "2026-12-04T11:05:02+00:00",
   "currency": "USD",
   "cik": 1030894,
   "financials": {
@@ -210,7 +210,7 @@
   "market": {
     "price": 230.19,
     "price_time": "2026-12-03T21:01:27+00:00",
-    "beta": 1.345,
+    "beta": 1.412,
     "market_cap": 29029677056,
     "shares_outstanding": 126111808,
     "shares_source": "EDGAR (2026-10-21)",
