@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "as_of": "2026-12-09T06:48:11+00:00",
+  "as_of": "2026-12-10T10:27:55+00:00",
   "currency": "USD",
   "cik": 1045810,
   "financials": {
@@ -193,43 +193,43 @@
       }
     ],
     "ttm": {
-      "end": "2026-07-26",
+      "end": "2026-10-25",
       "method": "ttm",
-      "revenue": 302970000000,
-      "gross_profit": 226241000000,
-      "cost_of_revenue": 76729000000,
-      "operating_income": 197579000000,
-      "pretax_income": 229743000000,
-      "income_tax": 36863000000,
-      "net_income": 192880000000,
-      "interest_expense": 464000000,
-      "sbc": 7241000000,
-      "dna": 3687000000,
-      "cfo": 134360000000,
-      "capex": 7354000000,
-      "net_capex": 3667000000,
-      "gross_margin": 0.7467439020365053,
-      "operating_margin": 0.652140475954715,
-      "effective_tax_rate": 0.16045320205621064,
-      "fcf": 127006000000,
-      "sbc_pct_revenue": 0.02390005611116612
+      "revenue": 361808000000,
+      "gross_profit": 271069000000,
+      "cost_of_revenue": 90739000000,
+      "operating_income": 239090000000,
+      "pretax_income": 270825000000,
+      "income_tax": 44568000000,
+      "net_income": 226257000000,
+      "interest_expense": 801000000,
+      "sbc": 7675000000,
+      "dna": 4190000000,
+      "cfo": 158863000000,
+      "capex": 10140000000,
+      "net_capex": 5950000000,
+      "gross_margin": 0.7492067615973113,
+      "operating_margin": 0.660820103480299,
+      "effective_tax_rate": 0.16456383273331487,
+      "fcf": 148723000000,
+      "sbc_pct_revenue": 0.0212129085039579
     },
     "balance": {
-      "date": "2026-07-26",
-      "cash": 22443000000,
+      "date": "2026-10-25",
+      "cash": 29089000000,
       "short_investments": null,
       "minority_interest": null,
-      "equity": 228984000000,
-      "total_assets": 320272000000,
+      "equity": 266666000000,
+      "total_assets": 372188000000,
       "nol": null,
-      "goodwill": 21125000000,
-      "intangibles": 2998000000,
-      "debt": 33366000000,
-      "operating_leases": 5494000000
+      "goodwill": 26451000000,
+      "intangibles": 4056000000,
+      "debt": 32371000000,
+      "operating_leases": 6342000000
     },
     "shares_outstanding": {
-      "value": 24100000000,
-      "date": "2026-08-21"
+      "value": 24000000000,
+      "date": "2026-12-07"
     }
   },
   "profile": {
@@ -245,27 +245,27 @@
     "summary_en": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California."
   },
   "market": {
-    "price": 129.86,
-    "price_time": "2026-12-08T21:00:00+00:00",
+    "price": 132.82,
+    "price_time": "2026-12-09T21:00:01+00:00",
     "beta": 2.318,
-    "market_cap": 3135729303552,
-    "shares_outstanding": 24100000000,
-    "shares_source": "EDGAR (2026-08-21)",
-    "shares_implied_by_mcap": 24146999103.280453,
+    "market_cap": 3207204700160,
+    "shares_outstanding": 24000000000,
+    "shares_source": "EDGAR (2026-12-07)",
+    "shares_implied_by_mcap": 24147001205.842495,
     "diluted_shares_wavg": {
-      "value": 24338000000,
-      "end": "2026-07-26"
+      "value": 24287000000,
+      "end": "2026-10-25"
     },
     "high_52w": 243.37,
     "low_52w": 124.5,
-    "vol_1y": 0.5138684871049706,
+    "vol_1y": 0.5144039681101109,
     "days": 251,
     "min_1y": 125.3296890258789,
     "max_1y": 238.85824584960938
   },
   "rates": {
     "risk_free": 0.0501,
-    "risk_free_date": "2026-12-07",
+    "risk_free_date": "2026-12-08",
     "erp": 0.045,
     "erp_source": "manual (VALUADOR_ERP)"
   },
@@ -286,7 +286,6 @@
   },
   "estimates": null,
   "warnings": [
-    "EDGAR: balance viejo: 2026-07-26",
     "sin consenso de analistas: g1 saldrá de la tendencia histórica"
   ]
 }
