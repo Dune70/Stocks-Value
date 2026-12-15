@@ -1,8 +1,8 @@
 {
   "ticker": "CAT",
-  "as_of": "2026-12-12T11:52:39+00:00",
-  "price": 530.0,
-  "price_time": "2026-12-11T21:00:03+00:00",
+  "as_of": "2026-12-15T16:03:18+00:00",
+  "price": 534.13,
+  "price_time": "2026-12-15T16:03:06+00:00",
   "profile": {
     "name": "Caterpillar Inc.",
     "exchange": "NYSE",
@@ -18,7 +18,7 @@
   "scenarios": {
     "todo_mal": {
       "label": "Todo sale mal",
-      "value_per_share": 136.16520335543623,
+      "value_per_share": 137.15440256273553,
       "weight": 0.0,
       "description": "ventas +5% anual los primeros 5 años, margen 13% en 10 años",
       "assumptions": {
@@ -26,15 +26,15 @@
         "margin_target": 0.12829388090982732,
         "sales_to_capital": 1.2556963496861195,
         "years_to_target": 10,
-        "g_terminal": 0.0343,
+        "g_terminal": 0.0338,
         "p_failure": 0.0
       },
-      "wacc": 0.10520430180706683,
-      "terminal_share": 0.46657441168751723
+      "wacc": 0.10472879354659127,
+      "terminal_share": 0.4676503781096436
     },
     "conservador": {
       "label": "Conservador",
-      "value_per_share": 248.44325085224742,
+      "value_per_share": 250.08590673796897,
       "weight": 0.25,
       "description": "ventas +9% anual los primeros 5 años, margen 16% en 8 años",
       "assumptions": {
@@ -42,15 +42,15 @@
         "margin_target": 0.15578542681907603,
         "sales_to_capital": 1.5068356196233434,
         "years_to_target": 8,
-        "g_terminal": 0.039299999999999995,
+        "g_terminal": 0.038799999999999994,
         "p_failure": 0.0
       },
-      "wacc": 0.10020430180706684,
-      "terminal_share": 0.6023781137962633
+      "wacc": 0.09972879354659128,
+      "terminal_share": 0.603255281991081
     },
     "base": {
       "label": "Base",
-      "value_per_share": 463.98433239760107,
+      "value_per_share": 466.81888371180247,
       "weight": 0.5,
       "description": "ventas +13% anual los primeros 5 años, margen 18% en 7 años",
       "assumptions": {
@@ -58,15 +58,15 @@
         "margin_target": 0.18327697272832474,
         "sales_to_capital": 1.6742617995814926,
         "years_to_target": 7,
-        "g_terminal": 0.0443,
+        "g_terminal": 0.0438,
         "p_failure": 0.0
       },
-      "wacc": 0.09520430180706684,
-      "terminal_share": 0.6998825593572469
+      "wacc": 0.09472879354659128,
+      "terminal_share": 0.7005453754248517
     },
     "optimista": {
       "label": "Optimista",
-      "value_per_share": 767.2698598492271,
+      "value_per_share": 771.6169887589641,
       "weight": 0.25,
       "description": "ventas +15% anual los primeros 5 años, margen 21% en 6 años",
       "assumptions": {
@@ -74,15 +74,15 @@
         "margin_target": 0.21076851863757343,
         "sales_to_capital": 1.841687979539642,
         "years_to_target": 6,
-        "g_terminal": 0.0493,
+        "g_terminal": 0.048799999999999996,
         "p_failure": 0.0
       },
-      "wacc": 0.09270430180706683,
-      "terminal_share": 0.7495956853891006
+      "wacc": 0.09222879354659128,
+      "terminal_share": 0.7501309633204338
     },
     "todo_bien": {
       "label": "Todo sale bien",
-      "value_per_share": 1236.0069254126295,
+      "value_per_share": 1242.501120137667,
       "weight": 0.0,
       "description": "ventas +19% anual los primeros 5 años, margen 24% en 5 años",
       "assumptions": {
@@ -90,71 +90,71 @@
         "margin_target": 0.23826006454682216,
         "sales_to_capital": 2.0928272494768656,
         "years_to_target": 5,
-        "g_terminal": 0.0493,
+        "g_terminal": 0.048799999999999996,
         "p_failure": 0.0
       },
-      "wacc": 0.09020430180706683,
-      "terminal_share": 0.7750753619014902
+      "wacc": 0.08972879354659127,
+      "terminal_share": 0.7755194773936176
     }
   },
   "weights_modified": false,
-  "intrinsic": 485.92044387416917,
+  "intrinsic": 488.8351657301345,
   "range": [
-    407.97783737003846,
-    603.7265617773267
+    410.37731222218827,
+    607.4288700980271
   ],
   "sensitivity": [
     {
       "wacc_shift": -0.005,
       "g_shift": -0.005,
-      "intrinsic": 518.5887523635757
+      "intrinsic": 521.6634752303456
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.0,
-      "intrinsic": 556.211106970049
+      "intrinsic": 559.5628500805769
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.005,
-      "intrinsic": 603.7265617773267
+      "intrinsic": 607.4288700980271
     },
     {
       "wacc_shift": 0.0,
       "g_shift": -0.005,
-      "intrinsic": 457.929320050417
+      "intrinsic": 460.63282396008617
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.0,
-      "intrinsic": 485.92044387416917
+      "intrinsic": 488.8351657301345
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.005,
-      "intrinsic": 520.2752366572504
+      "intrinsic": 523.4499877830636
     },
     {
       "wacc_shift": 0.005,
       "g_shift": -0.005,
-      "intrinsic": 407.97783737003846
+      "intrinsic": 410.37731222218827
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.0,
-      "intrinsic": 429.2133998875743
+      "intrinsic": 431.77736394412193
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.005,
-      "intrinsic": 454.6797402048751
+      "intrinsic": 457.4417828315451
     }
   ],
-  "potential": -0.08316897382232236,
-  "margin_of_safety": -0.09071352457285249,
+  "potential": -0.0848011425493147,
+  "margin_of_safety": -0.09265870674875068,
   "reverse_dcf": {
-    "margin": 0.20516015707531027,
-    "growth_g1": 0.1507076426758286,
+    "margin": 0.20547748995136927,
+    "growth_g1": 0.15101342913502264,
     "current_margin": 0.18327697272832474,
     "base_margin": 0.18327697272832474,
     "base_g1": 0.12505744955284004
@@ -164,48 +164,48 @@
       {
         "zone": "Compra excepcional",
         "from": null,
-        "to": 136.16520335543623,
+        "to": 137.15440256273553,
         "reachable_1y": false
       },
       {
         "zone": "Convicción",
-        "from": 136.16520335543623,
-        "to": 248.44325085224742,
+        "from": 137.15440256273553,
+        "to": 250.08590673796897,
         "reachable_1y": false
       },
       {
         "zone": "Comprar",
-        "from": 248.44325085224742,
-        "to": 356.2137916249242,
+        "from": 250.08590673796897,
+        "to": 358.4523952248857,
         "reachable_1y": true
       },
       {
         "zone": "Sumar de a poco",
-        "from": 356.2137916249242,
-        "to": 440.785115777721,
+        "from": 358.4523952248857,
+        "to": 443.4779395262123,
         "reachable_1y": true
       },
       {
         "zone": "Mantener",
-        "from": 440.785115777721,
-        "to": 615.627096123414,
+        "from": 443.4779395262123,
+        "to": 619.2179362353833,
         "reachable_1y": true
       },
       {
         "zone": "Reducir",
-        "from": 615.627096123414,
-        "to": 767.2698598492271,
+        "from": 619.2179362353833,
+        "to": 771.6169887589641,
         "reachable_1y": true
       },
       {
         "zone": "Vender",
-        "from": 767.2698598492271,
-        "to": 1236.0069254126295,
+        "from": 771.6169887589641,
+        "to": 1242.501120137667,
         "reachable_1y": true
       },
       {
         "zone": "Venta excepcional",
-        "from": 1236.0069254126295,
+        "from": 1242.501120137667,
         "to": null,
         "reachable_1y": false
       }
@@ -214,16 +214,16 @@
     "zone_index": 4,
     "tolerance": {
       "pct": 0.08,
-      "moves_up_above": 664.8772638132872,
-      "moves_down_below": 405.5223065155033
+      "moves_up_above": 668.755371134214,
+      "moves_down_below": 407.99970436411536
     },
     "reach_band_1y": [
-      342.72744131493556,
-      819.601718853549
+      345.75566838560445,
+      825.1342869723384
     ]
   },
   "recommendation": "Mantener",
-  "volatility_1y": 0.43594150700226014,
+  "volatility_1y": 0.4349068901514405,
   "notes": [
     "g1 = mitad tendencia de 3 años (4.4%) y mitad último año (20.6%)",
     "margen objetivo = el actual (supera a la industria)",
