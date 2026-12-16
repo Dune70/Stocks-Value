@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "as_of": "2026-12-15T16:03:15+00:00",
+  "as_of": "2026-12-16T09:52:09+00:00",
   "currency": "USD",
   "cik": 1341439,
   "financials": {
@@ -193,43 +193,43 @@
       }
     ],
     "ttm": {
-      "end": "2026-08-31",
+      "end": "2026-11-30",
       "method": "ttm",
-      "revenue": 71776000000,
+      "revenue": 77808000000,
       "gross_profit": null,
       "cost_of_revenue": null,
-      "operating_income": 23057000000,
-      "pretax_income": 21734000000,
-      "income_tax": 2814000000,
-      "net_income": 18920000000,
-      "interest_expense": 5104000000,
-      "sbc": 4814000000,
-      "dna": 9428000000,
-      "cfo": 46940000000,
-      "capex": 75660000000,
-      "net_capex": 66232000000,
+      "operating_income": 25756000000,
+      "pretax_income": 21629000000,
+      "income_tax": 3886000000,
+      "net_income": 17743000000,
+      "interest_expense": 5578000000,
+      "sbc": 4798000000,
+      "dna": 11893000000,
+      "cfo": 51281000000,
+      "capex": 94452000000,
+      "net_capex": 82559000000,
       "gross_margin": null,
-      "operating_margin": 0.3212355104770397,
-      "effective_tax_rate": 0.12947455599521487,
-      "fcf": -28720000000,
-      "sbc_pct_revenue": 0.06706977262594739
+      "operating_margin": 0.33101994653506067,
+      "effective_tax_rate": 0.17966618891303343,
+      "fcf": -43171000000,
+      "sbc_pct_revenue": 0.06166461032284598
     },
     "balance": {
-      "date": "2026-08-31",
-      "cash": 36369000000,
-      "short_investments": 708000000,
-      "minority_interest": 424000000,
-      "equity": 66772000000,
-      "total_assets": 303259000000,
+      "date": "2026-11-30",
+      "cash": 33884000000,
+      "short_investments": 854000000,
+      "minority_interest": 478000000,
+      "equity": 81235000000,
+      "total_assets": 339586000000,
       "nol": null,
-      "goodwill": 62267000000,
+      "goodwill": 62193000000,
       "intangibles": null,
       "debt": 129541000000,
-      "operating_leases": 34621000000
+      "operating_leases": 42488000000
     },
     "shares_outstanding": {
-      "value": 3023736000,
-      "date": "2026-09-07"
+      "value": 3139447000,
+      "date": "2026-12-10"
     }
   },
   "profile": {
@@ -245,27 +245,27 @@
     "summary_en": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas."
   },
   "market": {
-    "price": 107.3301,
-    "price_time": "2026-12-15T16:03:14+00:00",
-    "beta": null,
-    "market_cap": 334623932416,
-    "shares_outstanding": 3023736000,
-    "shares_source": "EDGAR (2026-09-07)",
-    "shares_implied_by_mcap": 3117708195.7065167,
+    "price": 108.32,
+    "price_time": "2026-12-15T21:04:09+00:00",
+    "beta": 1.813,
+    "market_cap": 337710120960,
+    "shares_outstanding": 3139447000,
+    "shares_source": "EDGAR (2026-12-10)",
+    "shares_implied_by_mcap": 3117707911.373708,
     "diluted_shares_wavg": {
-      "value": 3000000000,
-      "end": "2026-08-31"
+      "value": 3046000000,
+      "end": "2026-11-30"
     },
     "high_52w": 250.25,
     "low_52w": 92.27,
-    "vol_1y": 0.6152293302064887,
-    "days": 252,
+    "vol_1y": 0.6110096938822351,
+    "days": 250,
     "min_1y": 94.80000305175781,
     "max_1y": 246.37844848632812
   },
   "rates": {
-    "risk_free": 0.048799999999999996,
-    "risk_free_date": "2026-12-11",
+    "risk_free": 0.048600000000000004,
+    "risk_free_date": "2026-12-14",
     "erp": 0.045,
     "erp_source": "manual (VALUADOR_ERP)"
   },
@@ -284,9 +284,7 @@
   },
   "estimates": null,
   "warnings": [
-    "EDGAR: deuda del trimestre (7,625 M) es menos de la mitad de la del 10-K (129,541 M): probablemente falta la de largo plazo; se usa la del 10-K",
-    "mercado: acciones: 3,023,736,000 (EDGAR (2026-09-07)) vs capitalización/precio 3,117,708,196; puede faltar una clase de acciones",
-    "mercado: yfinance sin beta: se usará la beta de la industria (Damodaran)",
+    "EDGAR: deuda del trimestre (10,000 M) es menos de la mitad de la del 10-K (129,541 M): probablemente falta la de largo plazo; se usa la del 10-K",
     "sin consenso de analistas: g1 saldrá de la tendencia histórica"
   ]
 }
