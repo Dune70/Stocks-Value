@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "as_of": "2026-12-16T09:52:08+00:00",
+  "as_of": "2026-12-17T02:29:56+00:00",
   "currency": "USD",
   "cik": 1045810,
   "financials": {
@@ -245,27 +245,27 @@
     "summary_en": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California."
   },
   "market": {
-    "price": 119.22,
-    "price_time": "2026-12-15T21:00:00+00:00",
+    "price": 123.28,
+    "price_time": "2026-12-16T21:00:00+00:00",
     "beta": 2.318,
-    "market_cap": 2861280002048,
+    "market_cap": 2958719975424,
     "shares_outstanding": 24000000000,
     "shares_source": "EDGAR (2026-12-07)",
-    "shares_implied_by_mcap": 24000000017.178326,
+    "shares_implied_by_mcap": 23999999800.64893,
     "diluted_shares_wavg": {
       "value": 24287000000,
       "end": "2026-10-25"
     },
     "high_52w": 243.37,
-    "low_52w": 119.11,
-    "vol_1y": 0.5181823049352371,
-    "days": 250,
-    "min_1y": 123.62000274658203,
+    "low_52w": 118.25,
+    "vol_1y": 0.5181403399861386,
+    "days": 251,
+    "min_1y": 119.22000122070312,
     "max_1y": 238.85824584960938
   },
   "rates": {
-    "risk_free": 0.048600000000000004,
-    "risk_free_date": "2026-12-14",
+    "risk_free": 0.0484,
+    "risk_free_date": "2026-12-15",
     "erp": 0.045,
     "erp_source": "manual (VALUADOR_ERP)"
   },
