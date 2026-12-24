@@ -1,6 +1,6 @@
 {
   "ticker": "SNDK",
-  "as_of": "2026-12-23T02:28:12+00:00",
+  "as_of": "2026-12-24T02:42:02+00:00",
   "currency": "USD",
   "cik": 2023554,
   "financials": {
@@ -208,27 +208,27 @@
     "summary_en": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California."
   },
   "market": {
-    "price": 86.34,
-    "price_time": "2026-12-22T21:00:00+00:00",
+    "price": 87.315,
+    "price_time": "2026-12-23T21:00:00+00:00",
     "beta": null,
-    "market_cap": 98282102784,
+    "market_cap": 99391963136,
     "shares_outstanding": 142289365,
     "shares_source": "EDGAR (2026-10-26)",
-    "shares_implied_by_mcap": 1138314834.19041,
+    "shares_implied_by_mcap": 1138314873.0000572,
     "diluted_shares_wavg": {
       "value": 154000000,
       "end": "2026-10-02"
     },
     "high_52w": 294.29874,
-    "low_52w": 29.25,
-    "vol_1y": 1.1395865434140318,
+    "low_52w": 29.405,
+    "vol_1y": 1.1414095156235755,
     "days": 250,
     "min_1y": 29.672500610351562,
     "max_1y": 291.875
   },
   "rates": {
     "risk_free": 0.050199999999999995,
-    "risk_free_date": "2026-12-21",
+    "risk_free_date": "2026-12-22",
     "erp": 0.045,
     "erp_source": "manual (VALUADOR_ERP)"
   },
@@ -250,7 +250,7 @@
   "estimates": null,
   "warnings": [
     "EDGAR: debt del balance tomado del último 10-K (2026-07-03)",
-    "mercado: acciones: 142,289,365 (EDGAR (2026-10-26)) vs capitalización/precio 1,138,314,834; puede faltar una clase de acciones",
+    "mercado: acciones: 142,289,365 (EDGAR (2026-10-26)) vs capitalización/precio 1,138,314,873; puede faltar una clase de acciones",
     "mercado: yfinance sin beta: se usará la beta de la industria (Damodaran)",
     "Damodaran: 'Computer Hardware' se asoció a 'Computer Services'. Candidatas: Computer Services | Computers/Peripherals | Rubber& Tires. Fijá la correcta en data/industry_map.json (lista completa: python -m valuador industrias)",
     "sin consenso de analistas: g1 saldrá de la tendencia histórica"
