@@ -1,6 +1,6 @@
 {
   "ticker": "GOOGL",
-  "as_of": "2026-12-24T02:41:57+00:00",
+  "as_of": "2026-12-25T02:37:59+00:00",
   "currency": "USD",
   "cik": 1652044,
   "financials": {
@@ -242,20 +242,20 @@
     "summary_en": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California."
   },
   "market": {
-    "price": 289.42,
-    "price_time": "2026-12-23T21:00:00+00:00",
+    "price": 292.91,
+    "price_time": "2026-12-24T18:00:01+00:00",
     "beta": 1.197,
-    "market_cap": 3558129532928,
+    "market_cap": 3601035427840,
     "shares_outstanding": 12294000000,
     "shares_source": "yfinance (implied, todas las clases)",
-    "shares_implied_by_mcap": 12294000182.876097,
+    "shares_implied_by_mcap": 12293999617.083744,
     "diluted_shares_wavg": {
       "value": 12324000000,
       "end": "2026-09-30"
     },
     "high_52w": 408.61,
     "low_52w": 259.0,
-    "vol_1y": 0.35097119576887525,
+    "vol_1y": 0.351184896343346,
     "days": 251,
     "min_1y": 262.57000732421875,
     "max_1y": 401.81121826171875
