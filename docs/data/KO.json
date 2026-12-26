@@ -1,6 +1,6 @@
 {
   "ticker": "KO",
-  "as_of": "2026-12-25T02:38:06+00:00",
+  "as_of": "2026-12-26T02:22:55+00:00",
   "price": 94.07,
   "price_time": "2026-12-24T18:00:02+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 63.13414087884584
     },
     "reach_band_1y": [
-      77.8491539900675,
-      113.67066238290826
+      77.8491514312312,
+      113.67066611916758
     ]
   },
   "recommendation": "Vender",
-  "volatility_1y": 0.18926615494250906,
+  "volatility_1y": 0.1892661878116696,
   "notes": [
     "g1 = mitad tendencia de 3 años (3.7%) y mitad último año (8.7%)",
     "margen objetivo = el actual (supera a la industria)",

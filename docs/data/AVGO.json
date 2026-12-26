@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "as_of": "2026-12-25T02:38:06+00:00",
+  "as_of": "2026-12-26T02:22:54+00:00",
   "price": 398.38,
   "price_time": "2026-12-24T18:00:01+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 256.6221589713122
     },
     "reach_band_1y": [
-      241.08319874340663,
-      658.3064486750777
+      241.08320056785,
+      658.3064436932174
     ]
   },
   "recommendation": "Comprar",
-  "volatility_1y": 0.5022642267305351,
+  "volatility_1y": 0.5022642191628431,
   "notes": [
     "g1 = mitad tendencia de 3 años (43.8%) y mitad último año (66.7%)",
     "g1 recortado de 55.3% al rango −5% / 35%",

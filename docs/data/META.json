@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "as_of": "2026-12-25T02:38:06+00:00",
+  "as_of": "2026-12-26T02:22:55+00:00",
   "price": 736.89,
   "price_time": "2026-12-24T18:00:01+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 549.2334919550499
     },
     "reach_band_1y": [
-      477.1312078539612,
-      1138.0661402181888
+      477.131204748457,
+      1138.0661476255207
     ]
   },
   "recommendation": "Sumar de a poco",
-  "volatility_1y": 0.43464710537848394,
+  "volatility_1y": 0.4346471118871845,
   "notes": [
     "g1 = mitad tendencia de 3 años (19.9%) y mitad último año (27.9%)",
     "margen objetivo = el actual (supera a la industria)",

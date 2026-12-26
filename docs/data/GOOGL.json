@@ -1,6 +1,6 @@
 {
   "ticker": "GOOGL",
-  "as_of": "2026-12-25T02:38:06+00:00",
+  "as_of": "2026-12-26T02:22:55+00:00",
   "price": 292.91,
   "price_time": "2026-12-24T18:00:01+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 245.6740762964899
     },
     "reach_band_1y": [
-      206.16575852269963,
-      416.15188048093603
+      206.16576438308192,
+      416.1518686515757
     ]
   },
   "recommendation": "Mantener",
-  "volatility_1y": 0.351184896343346,
+  "volatility_1y": 0.3511848679177614,
   "notes": [
     "g1 = mitad tendencia de 3 años (12.5%) y mitad último año (23.3%)",
     "margen objetivo = el actual (supera a la industria)",
