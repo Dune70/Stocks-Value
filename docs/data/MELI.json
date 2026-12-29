@@ -1,8 +1,8 @@
 {
   "ticker": "MELI",
-  "as_of": "2026-12-26T02:22:55+00:00",
-  "price": 1529.8,
-  "price_time": "2026-12-24T18:00:01+00:00",
+  "as_of": "2026-12-29T04:14:36+00:00",
+  "price": 1515.59,
+  "price_time": "2026-12-28T21:00:01+00:00",
   "profile": {
     "name": "MercadoLibre, Inc.",
     "exchange": "Nasdaq",
@@ -18,7 +18,7 @@
   "scenarios": {
     "todo_mal": {
       "label": "Todo sale mal",
-      "value_per_share": 2850.983559742778,
+      "value_per_share": 2844.204770625732,
       "weight": 0.0,
       "description": "ventas +14% anual los primeros 5 años, margen 28% en 10 años",
       "assumptions": {
@@ -26,15 +26,15 @@
         "margin_target": 0.28173802586999996,
         "sales_to_capital": 3.7482622798887864,
         "years_to_target": 10,
-        "g_terminal": 0.035199999999999995,
+        "g_terminal": 0.0354,
         "p_failure": 0.0
       },
-      "wacc": 0.07968599429853794,
-      "terminal_share": 0.6303382621977579
+      "wacc": 0.07987392887907745,
+      "terminal_share": 0.6299231708160227
     },
     "conservador": {
       "label": "Conservador",
-      "value_per_share": 7686.279086948597,
+      "value_per_share": 7667.473053965008,
       "weight": 0.25,
       "description": "ventas +24% anual los primeros 5 años, margen 34% en 8 años",
       "assumptions": {
@@ -42,15 +42,15 @@
         "margin_target": 0.342110459985,
         "sales_to_capital": 4.4979147358665434,
         "years_to_target": 8,
-        "g_terminal": 0.04019999999999999,
+        "g_terminal": 0.0404,
         "p_failure": 0.0
       },
-      "wacc": 0.07468599429853795,
-      "terminal_share": 0.6670475482580516
+      "wacc": 0.07487392887907746,
+      "terminal_share": 0.6666294432454232
     },
     "base": {
       "label": "Base",
-      "value_per_share": 19146.694180750408,
+      "value_per_share": 19096.832031333368,
       "weight": 0.5,
       "description": "ventas +35% anual los primeros 5 años, margen 40% en 7 años",
       "assumptions": {
@@ -58,15 +58,15 @@
         "margin_target": 0.4024828941,
         "sales_to_capital": 4.997683039851715,
         "years_to_target": 7,
-        "g_terminal": 0.0452,
+        "g_terminal": 0.0454,
         "p_failure": 0.0
       },
-      "wacc": 0.06968599429853795,
-      "terminal_share": 0.7128017723287614
+      "wacc": 0.06987392887907745,
+      "terminal_share": 0.7123919712365568
     },
     "optimista": {
       "label": "Optimista",
-      "value_per_share": 37001.22941296936,
+      "value_per_share": 36900.85991099056,
       "weight": 0.25,
       "description": "ventas +42% anual los primeros 5 años, margen 46% en 6 años",
       "assumptions": {
@@ -74,15 +74,15 @@
         "margin_target": 0.462855328215,
         "sales_to_capital": 5.497451343836887,
         "years_to_target": 6,
-        "g_terminal": 0.050199999999999995,
+        "g_terminal": 0.0504,
         "p_failure": 0.0
       },
-      "wacc": 0.06718599429853794,
-      "terminal_share": 0.7447300328512894
+      "wacc": 0.06737392887907745,
+      "terminal_share": 0.74433440067362
     },
     "todo_bien": {
       "label": "Todo sale bien",
-      "value_per_share": 77580.38771622977,
+      "value_per_share": 77368.94714374164,
       "weight": 0.0,
       "description": "ventas +52% anual los primeros 5 años, margen 52% en 5 años",
       "assumptions": {
@@ -90,71 +90,71 @@
         "margin_target": 0.52322776233,
         "sales_to_capital": 6.247103799814644,
         "years_to_target": 5,
-        "g_terminal": 0.050199999999999995,
+        "g_terminal": 0.0504,
         "p_failure": 0.0
       },
-      "wacc": 0.06468599429853794,
-      "terminal_share": 0.7692996993961093
+      "wacc": 0.06487392887907745,
+      "terminal_share": 0.76893886571739
     }
   },
   "weights_modified": false,
-  "intrinsic": 20745.224215354694,
+  "intrinsic": 20690.499256905576,
   "range": [
-    17829.387924171606,
-    25085.528701462998
+    17784.74909376482,
+    25015.297148516165
   ],
   "sensitivity": [
     {
       "wacc_shift": -0.005,
       "g_shift": -0.005,
-      "intrinsic": 22337.23442585893
+      "intrinsic": 22279.098092897297
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.0,
-      "intrinsic": 23563.342505172743
+      "intrinsic": 23499.867179884317
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.005,
-      "intrinsic": 25085.528701462998
+      "intrinsic": 25015.297148516165
     },
     {
       "wacc_shift": 0.0,
       "g_shift": -0.005,
-      "intrinsic": 19863.42035488042
+      "intrinsic": 19812.724462858823
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.0,
-      "intrinsic": 20745.224215354694
+      "intrinsic": 20690.499256905576
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.005,
-      "intrinsic": 21803.510500000415
+      "intrinsic": 21743.83431125905
     },
     {
       "wacc_shift": 0.005,
       "g_shift": -0.005,
-      "intrinsic": 17829.387924171606
+      "intrinsic": 17784.74909376482
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.0,
-      "intrinsic": 18475.13996103671
+      "intrinsic": 18427.392448912036
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.005,
-      "intrinsic": 19227.955899378903
+      "intrinsic": 19176.47741113228
     }
   ],
-  "potential": 12.560742721502612,
-  "margin_of_safety": 0.9262577263991338,
+  "potential": 12.651778684806297,
+  "margin_of_safety": 0.9267494717656867,
   "reverse_dcf": {
-    "margin": 0.046938053206742894,
-    "growth_g1": -0.0827424592228082,
+    "margin": 0.04676279395153929,
+    "growth_g1": -0.08379885012714722,
     "current_margin": 0.07421540378475197,
     "base_margin": 0.4024828941,
     "base_g1": 0.35,
@@ -165,48 +165,48 @@
       {
         "zone": "Compra excepcional",
         "from": null,
-        "to": 2850.983559742778,
+        "to": 2844.204770625732,
         "reachable_1y": true
       },
       {
         "zone": "Convicción",
-        "from": 2850.983559742778,
-        "to": 7686.279086948597,
+        "from": 2844.204770625732,
+        "to": 7667.473053965008,
         "reachable_1y": false
       },
       {
         "zone": "Comprar",
-        "from": 7686.279086948597,
-        "to": 13416.486633849503,
+        "from": 7667.473053965008,
+        "to": 13382.152542649188,
         "reachable_1y": false
       },
       {
         "zone": "Sumar de a poco",
-        "from": 13416.486633849503,
-        "to": 18189.359471712887,
+        "from": 13382.152542649188,
+        "to": 18141.990429766698,
         "reachable_1y": false
       },
       {
         "zone": "Mantener",
-        "from": 18189.359471712887,
-        "to": 28073.961796859883,
+        "from": 18141.990429766698,
+        "to": 27998.845971161965,
         "reachable_1y": false
       },
       {
         "zone": "Reducir",
-        "from": 28073.961796859883,
-        "to": 37001.22941296936,
+        "from": 27998.845971161965,
+        "to": 36900.85991099056,
         "reachable_1y": false
       },
       {
         "zone": "Vender",
-        "from": 37001.22941296936,
-        "to": 77580.38771622977,
+        "from": 36900.85991099056,
+        "to": 77368.94714374164,
         "reachable_1y": false
       },
       {
         "zone": "Venta excepcional",
-        "from": 77580.38771622977,
+        "from": 77368.94714374164,
         "to": null,
         "reachable_1y": false
       }
@@ -215,16 +215,16 @@
     "zone_index": 0,
     "tolerance": {
       "pct": 0.08,
-      "moves_up_above": 3079.0622445222007,
+      "moves_up_above": 3071.741152275791,
       "moves_down_below": null
     },
     "reach_band_1y": [
-      1004.656724413375,
-      2329.440477658185
+      995.2828807913794,
+      2307.899686040592
     ]
   },
   "recommendation": "Compra excepcional",
-  "volatility_1y": 0.42049109249002514,
+  "volatility_1y": 0.42053308202045536,
   "notes": [
     "g1 = mitad tendencia de 3 años (38.9%) y mitad último año (46.9%)",
     "g1 recortado de 42.9% al rango −5% / 35%",
