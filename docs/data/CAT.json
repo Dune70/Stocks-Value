@@ -1,8 +1,8 @@
 {
   "ticker": "CAT",
-  "as_of": "2026-12-29T04:14:36+00:00",
-  "price": 586.31,
-  "price_time": "2026-12-28T21:00:02+00:00",
+  "as_of": "2026-12-30T02:45:11+00:00",
+  "price": 584.0,
+  "price_time": "2026-12-29T21:00:02+00:00",
   "profile": {
     "name": "Caterpillar Inc.",
     "exchange": "NYSE",
@@ -18,7 +18,7 @@
   "scenarios": {
     "todo_mal": {
       "label": "Todo sale mal",
-      "value_per_share": 133.89805025826635,
+      "value_per_share": 133.90193386826138,
       "weight": 0.0,
       "description": "ventas +5% anual los primeros 5 años, margen 13% en 10 años",
       "assumptions": {
@@ -29,12 +29,12 @@
         "g_terminal": 0.0354,
         "p_failure": 0.0
       },
-      "wacc": 0.10637258080632736,
-      "terminal_share": 0.46415064008047663
+      "wacc": 0.10636863736150752,
+      "terminal_share": 0.4641530852859189
     },
     "conservador": {
       "label": "Conservador",
-      "value_per_share": 244.66176331297058,
+      "value_per_share": 244.6684638804158,
       "weight": 0.25,
       "description": "ventas +9% anual los primeros 5 años, margen 16% en 8 años",
       "assumptions": {
@@ -45,12 +45,12 @@
         "g_terminal": 0.0404,
         "p_failure": 0.0
       },
-      "wacc": 0.10137258080632737,
-      "terminal_share": 0.6003879993170883
+      "wacc": 0.10136863736150753,
+      "terminal_share": 0.6003899895577682
     },
     "base": {
       "label": "Base",
-      "value_per_share": 457.432278847268,
+      "value_per_share": 457.4443237863729,
       "weight": 0.5,
       "description": "ventas +13% anual los primeros 5 años, margen 18% en 7 años",
       "assumptions": {
@@ -61,12 +61,12 @@
         "g_terminal": 0.0454,
         "p_failure": 0.0
       },
-      "wacc": 0.09637258080632737,
-      "terminal_share": 0.698373997027073
+      "wacc": 0.09636863736150753,
+      "terminal_share": 0.698375431398399
     },
     "optimista": {
       "label": "Optimista",
-      "value_per_share": 757.1764373855375,
+      "value_per_share": 757.1959021400253,
       "weight": 0.25,
       "description": "ventas +15% anual los primeros 5 años, margen 21% en 6 años",
       "assumptions": {
@@ -77,12 +77,12 @@
         "g_terminal": 0.0504,
         "p_failure": 0.0
       },
-      "wacc": 0.09387258080632736,
-      "terminal_share": 0.7483746450330584
+      "wacc": 0.09386863736150752,
+      "terminal_share": 0.7483757803601739
     },
     "todo_bien": {
       "label": "Todo sale bien",
-      "value_per_share": 1220.8552517008718,
+      "value_per_share": 1220.8861822006531,
       "weight": 0.0,
       "description": "ventas +19% anual los primeros 5 años, margen 24% en 5 años",
       "assumptions": {
@@ -93,68 +93,68 @@
         "g_terminal": 0.0504,
         "p_failure": 0.0
       },
-      "wacc": 0.09137258080632736,
-      "terminal_share": 0.774060796705079
+      "wacc": 0.09136863736150752,
+      "terminal_share": 0.7740617344058002
     }
   },
   "weights_modified": false,
-  "intrinsic": 479.175689598261,
+  "intrinsic": 479.1882533982967,
   "range": [
-    402.4167780075128,
-    595.1733455165273
+    402.4273736196771,
+    595.1888886943382
   ],
   "sensitivity": [
     {
       "wacc_shift": -0.005,
       "g_shift": -0.005,
-      "intrinsic": 511.46854328178154
+      "intrinsic": 511.48196559173056
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.0,
-      "intrinsic": 548.4583362297672
+      "intrinsic": 548.4726958337043
     },
     {
       "wacc_shift": -0.005,
       "g_shift": 0.005,
-      "intrinsic": 595.1733455165273
+      "intrinsic": 595.1888886943382
     },
     {
       "wacc_shift": 0.0,
       "g_shift": -0.005,
-      "intrinsic": 451.666206461402
+      "intrinsic": 451.67807619746395
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.0,
-      "intrinsic": 479.175689598261
+      "intrinsic": 479.1882533982967
     },
     {
       "wacc_shift": 0.0,
       "g_shift": 0.005,
-      "intrinsic": 512.9376082550368
+      "intrinsic": 512.9510237286956
     },
     {
       "wacc_shift": 0.005,
       "g_shift": -0.005,
-      "intrinsic": 402.4167780075128
+      "intrinsic": 402.4273736196771
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.0,
-      "intrinsic": 423.27778384184046
+      "intrinsic": 423.28890355091215
     },
     {
       "wacc_shift": 0.005,
       "g_shift": 0.005,
-      "intrinsic": 448.29315884920595
+      "intrinsic": 448.30490690122247
     }
   ],
-  "potential": -0.1827263911612269,
-  "margin_of_safety": -0.22358043767111796,
+  "potential": -0.179472168838533,
+  "margin_of_safety": -0.2187277043174612,
   "reverse_dcf": {
-    "margin": 0.22650512367989023,
-    "growth_g1": 0.17305360934582625,
+    "margin": 0.22572525996133147,
+    "growth_g1": 0.17228267824049803,
     "current_margin": 0.18327697272832474,
     "base_margin": 0.18327697272832474,
     "base_g1": 0.12505744955284004
@@ -164,48 +164,48 @@
       {
         "zone": "Compra excepcional",
         "from": null,
-        "to": 133.89805025826635,
+        "to": 133.90193386826138,
         "reachable_1y": false
       },
       {
         "zone": "Convicción",
-        "from": 133.89805025826635,
-        "to": 244.66176331297058,
+        "from": 133.90193386826138,
+        "to": 244.6684638804158,
         "reachable_1y": false
       },
       {
         "zone": "Comprar",
-        "from": 244.66176331297058,
-        "to": 351.0470210801193,
+        "from": 244.6684638804158,
+        "to": 351.05639383339434,
         "reachable_1y": false
       },
       {
         "zone": "Sumar de a poco",
-        "from": 351.0470210801193,
-        "to": 434.56066490490457,
+        "from": 351.05639383339434,
+        "to": 434.5721075970542,
         "reachable_1y": true
       },
       {
         "zone": "Mantener",
-        "from": 434.56066490490457,
-        "to": 607.3043581164027,
+        "from": 434.5721075970542,
+        "to": 607.3201129631991,
         "reachable_1y": true
       },
       {
         "zone": "Reducir",
-        "from": 607.3043581164027,
-        "to": 757.1764373855375,
+        "from": 607.3201129631991,
+        "to": 757.1959021400253,
         "reachable_1y": true
       },
       {
         "zone": "Vender",
-        "from": 757.1764373855375,
-        "to": 1220.8552517008718,
+        "from": 757.1959021400253,
+        "to": 1220.8861822006531,
         "reachable_1y": true
       },
       {
         "zone": "Venta excepcional",
-        "from": 1220.8552517008718,
+        "from": 1220.8861822006531,
         "to": null,
         "reachable_1y": false
       }
@@ -214,16 +214,16 @@
     "zone_index": 4,
     "tolerance": {
       "pct": 0.08,
-      "moves_up_above": 655.8887067657149,
-      "moves_down_below": 399.7958117125122
+      "moves_up_above": 655.9057220002551,
+      "moves_down_below": 399.8063389892899
     },
     "reach_band_1y": [
-      378.69072110138336,
-      907.7576949871142
+      377.19372585969063,
+      904.1931946844386
     ]
   },
   "recommendation": "Mantener",
-  "volatility_1y": 0.4371288273085682,
+  "volatility_1y": 0.4371420656651342,
   "notes": [
     "g1 = mitad tendencia de 3 años (4.4%) y mitad último año (20.6%)",
     "margen objetivo = el actual (supera a la industria)",
