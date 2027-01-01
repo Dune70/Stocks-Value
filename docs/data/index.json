@@ -2,121 +2,121 @@
   {
     "ticker": "AMZN",
     "name": "Amazon.com, Inc.",
-    "price": 271.84,
-    "intrinsic": 568.1117488786842,
+    "price": 270.02,
+    "intrinsic": 568.9473509550276,
     "recommendation": "Convicción",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:58+00:00"
   },
   {
     "ticker": "AVGO",
     "name": "Broadcom Inc.",
-    "price": 393.69,
-    "intrinsic": 713.0641935563216,
+    "price": 386.85,
+    "intrinsic": 713.8137282189615,
     "recommendation": "Comprar",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:58+00:00"
   },
   {
     "ticker": "CAT",
     "name": "Caterpillar Inc.",
-    "price": 574.12,
-    "intrinsic": 477.5070654162497,
+    "price": 567.74,
+    "intrinsic": 478.12139804535184,
     "recommendation": "Mantener",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:58+00:00"
   },
   {
     "ticker": "CLS",
     "name": "Celestica Inc.",
-    "price": 225.45,
-    "intrinsic": 834.1213781602557,
+    "price": 224.5,
+    "intrinsic": 834.9899061990366,
     "recommendation": "Convicción",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:58+00:00"
   },
   {
     "ticker": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 282.05,
-    "intrinsic": 293.11159790688157,
+    "price": 281.25,
+    "intrinsic": 293.3988070241725,
     "recommendation": "Mantener",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "KO",
     "name": "The Coca-Cola Company",
-    "price": 94.11,
-    "intrinsic": 47.75697559993408,
+    "price": 93.24,
+    "intrinsic": 47.816087427089464,
     "recommendation": "Vender",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "MELI",
     "name": "MercadoLibre, Inc.",
-    "price": 1465.02,
-    "intrinsic": 20609.722609436787,
+    "price": 1478.85,
+    "intrinsic": 20636.696168640035,
     "recommendation": "Compra excepcional",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 705.19,
-    "intrinsic": 869.7662049726268,
+    "price": 703.13,
+    "intrinsic": 870.736555777981,
     "recommendation": "Sumar de a poco",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "MRVL",
     "name": "Marvell Technology, Inc.",
-    "price": 157.96,
-    "intrinsic": 116.23828122047668,
+    "price": 155.54,
+    "intrinsic": 116.38705586064546,
     "recommendation": "Reducir",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 462.17,
-    "intrinsic": 538.6305805798895,
+    "price": 457.31,
+    "intrinsic": 539.1395648279974,
     "recommendation": "Sumar de a poco",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "NVDA",
     "name": "NVIDIA Corporation",
-    "price": 136.67,
-    "intrinsic": 565.699374044186,
+    "price": 134.85,
+    "intrinsic": 566.2653491274029,
     "recommendation": "Convicción",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "ORCL",
     "name": "Oracle Corporation",
-    "price": 113.42,
-    "intrinsic": 172.68686470376352,
+    "price": 111.04,
+    "intrinsic": 173.20598031649357,
     "recommendation": "Sumar de a poco",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "PYPL",
     "name": "PayPal Holdings, Inc.",
-    "price": 55.84,
-    "intrinsic": 333.70163593485756,
+    "price": 54.48,
+    "intrinsic": 336.02915054095325,
     "recommendation": "Compra excepcional",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "SNDK",
     "name": "Sandisk Corporation",
-    "price": 85.55,
-    "intrinsic": 8934.199114229552,
+    "price": 83.77,
+    "intrinsic": 8943.017346569872,
     "recommendation": "Compra excepcional",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   },
   {
     "ticker": "TEM",
     "name": "Tempus AI, Inc.",
-    "price": 64.75,
-    "intrinsic": 46.48637254282172,
+    "price": 64.15,
+    "intrinsic": 46.55113673351748,
     "recommendation": "Reducir",
-    "as_of": "2026-12-31T02:48:19+00:00"
+    "as_of": "2027-01-01T02:46:59+00:00"
   }
 ]
