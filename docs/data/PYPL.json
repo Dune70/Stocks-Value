@@ -1,6 +1,6 @@
 {
   "ticker": "PYPL",
-  "as_of": "2027-01-01T02:46:59+00:00",
+  "as_of": "2027-01-02T02:43:34+00:00",
   "price": 54.48,
   "price_time": "2026-12-31T21:00:00+00:00",
   "profile": {
@@ -214,12 +214,12 @@
       "moves_down_below": null
     },
     "reach_band_1y": [
-      35.14332267431795,
-      84.4561690283488
+      35.14332133805201,
+      84.45617223965317
     ]
   },
   "recommendation": "Compra excepcional",
-  "volatility_1y": 0.4383990282217603,
+  "volatility_1y": 0.4383990662450847,
   "notes": [
     "g1 = mitad tendencia de 3 años (6.4%) y mitad último año (4.5%)",
     "margen objetivo = el de la industria",

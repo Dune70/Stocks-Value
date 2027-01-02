@@ -1,6 +1,6 @@
 {
   "ticker": "CAT",
-  "as_of": "2027-01-01T02:46:58+00:00",
+  "as_of": "2027-01-02T02:43:34+00:00",
   "price": 567.74,
   "price_time": "2026-12-31T21:57:08+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 398.89911381895763
     },
     "reach_band_1y": [
-      367.35351282869567,
-      877.4346680885243
+      367.3535025949429,
+      877.4346925321446
     ]
   },
   "recommendation": "Mantener",
-  "volatility_1y": 0.4353389328031623,
+  "volatility_1y": 0.4353389606612135,
   "notes": [
     "g1 = mitad tendencia de 3 años (4.4%) y mitad último año (20.6%)",
     "margen objetivo = el actual (supera a la industria)",

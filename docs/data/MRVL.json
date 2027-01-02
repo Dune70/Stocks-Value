@@ -1,6 +1,6 @@
 {
   "ticker": "MRVL",
-  "as_of": "2027-01-01T02:46:59+00:00",
+  "as_of": "2027-01-02T02:43:34+00:00",
   "price": 155.54,
   "price_time": "2026-12-31T21:00:01+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 135.3077376936641
     },
     "reach_band_1y": [
-      64.18756268773133,
-      376.9062196316131
+      64.18756201381841,
+      376.90622358879676
     ]
   },
   "recommendation": "Reducir",
-  "volatility_1y": 0.8850934689439293,
+  "volatility_1y": 0.8850934794430493,
   "notes": [
     "g1 = mitad tendencia de 3 años (11.4%) y mitad último año (39.8%)",
     "margen objetivo = el de la industria",

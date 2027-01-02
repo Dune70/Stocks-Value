@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "as_of": "2027-01-01T02:46:59+00:00",
+  "as_of": "2027-01-02T02:43:34+00:00",
   "price": 111.04,
   "price_time": "2026-12-31T21:03:15+00:00",
   "profile": {
@@ -218,12 +218,12 @@
       "moves_down_below": 101.1408854454015
     },
     "reach_band_1y": [
-      59.93702321960114,
-      205.71394670077265
+      59.93702499484115,
+      205.71394060785047
     ]
   },
   "recommendation": "Sumar de a poco",
-  "volatility_1y": 0.6165960987725255,
+  "volatility_1y": 0.6165960691541045,
   "notes": [
     "margen objetivo = el actual (supera a la industria)",
     "g1 del base fijado a mano; los demás escenarios se mueven alrededor",

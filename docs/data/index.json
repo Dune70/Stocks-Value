@@ -5,7 +5,7 @@
     "price": 270.02,
     "intrinsic": 568.9473509550276,
     "recommendation": "Convicción",
-    "as_of": "2027-01-01T02:46:58+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "AVGO",
@@ -13,7 +13,7 @@
     "price": 386.85,
     "intrinsic": 713.8137282189615,
     "recommendation": "Comprar",
-    "as_of": "2027-01-01T02:46:58+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "CAT",
@@ -21,7 +21,7 @@
     "price": 567.74,
     "intrinsic": 478.12139804535184,
     "recommendation": "Mantener",
-    "as_of": "2027-01-01T02:46:58+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "CLS",
@@ -29,7 +29,7 @@
     "price": 224.5,
     "intrinsic": 834.9899061990366,
     "recommendation": "Convicción",
-    "as_of": "2027-01-01T02:46:58+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "GOOGL",
@@ -37,7 +37,7 @@
     "price": 281.25,
     "intrinsic": 293.3988070241725,
     "recommendation": "Mantener",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "KO",
@@ -45,7 +45,7 @@
     "price": 93.24,
     "intrinsic": 47.816087427089464,
     "recommendation": "Vender",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "MELI",
@@ -53,7 +53,7 @@
     "price": 1478.85,
     "intrinsic": 20636.696168640035,
     "recommendation": "Compra excepcional",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "META",
@@ -61,7 +61,7 @@
     "price": 703.13,
     "intrinsic": 870.736555777981,
     "recommendation": "Sumar de a poco",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "MRVL",
@@ -69,7 +69,7 @@
     "price": 155.54,
     "intrinsic": 116.38705586064546,
     "recommendation": "Reducir",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "MSFT",
@@ -77,7 +77,7 @@
     "price": 457.31,
     "intrinsic": 539.1395648279974,
     "recommendation": "Sumar de a poco",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "NVDA",
@@ -85,7 +85,7 @@
     "price": 134.85,
     "intrinsic": 566.2653491274029,
     "recommendation": "Convicción",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "ORCL",
@@ -93,7 +93,7 @@
     "price": 111.04,
     "intrinsic": 173.20598031649357,
     "recommendation": "Sumar de a poco",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "PYPL",
@@ -101,7 +101,7 @@
     "price": 54.48,
     "intrinsic": 336.02915054095325,
     "recommendation": "Compra excepcional",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "SNDK",
@@ -109,7 +109,7 @@
     "price": 83.77,
     "intrinsic": 8943.017346569872,
     "recommendation": "Compra excepcional",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   },
   {
     "ticker": "TEM",
@@ -117,6 +117,6 @@
     "price": 64.15,
     "intrinsic": 46.55113673351748,
     "recommendation": "Reducir",
-    "as_of": "2027-01-01T02:46:59+00:00"
+    "as_of": "2027-01-02T02:43:34+00:00"
   }
 ]
